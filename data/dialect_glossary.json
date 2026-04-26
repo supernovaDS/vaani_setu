@@ -1,0 +1,32 @@
+{
+  "north_karnataka": {
+    "keywords": ["karent", "kettogide", "voltage ertittu", "bari", "hogaythi", "bandilla", "kelsa aagilla"],
+    "phrases": {
+      "karent kettogide": "power failure / electricity cut off",
+      "voltage ertittu": "voltage fluctuation",
+      "neeru bandilla": "no water supply",
+      "reshun card sigilla": "ration card not received",
+      "raste kharab ide": "road is damaged",
+      "aaspathre dhoora ide": "hospital is far away"
+    }
+  },
+  "mysuru_mandya": {
+    "keywords": ["current hogide", "hogide", "baralla", "kelsagilla", "gothilla"],
+    "phrases": {
+      "current hogide": "power failure / electricity went out",
+      "neeru baralla": "no water supply",
+      "ration card baralla": "ration card not available",
+      "raste sariyagilla": "road is not proper",
+      "dawakhane dooradalli ide": "hospital is far"
+    }
+  },
+  "coastal_karnataka": {
+    "keywords": ["light poile", "poile", "yenda", "barale", "dakkale"],
+    "phrases": {
+      "light poile": "power failure / light went out",
+      "neeru barale": "no water coming",
+      "ration card dakkale": "ration card not received",
+      "raste sariyag ile": "road is not good"
+    }
+  }
+}

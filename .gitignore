@@ -1,0 +1,13 @@
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+*.log
+
+# Requested ignores
+issue_images/
+features.md
+implementation.md
+issues.md
+llm.md

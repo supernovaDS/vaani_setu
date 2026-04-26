@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {
+      "id": "electricity",
+      "name": "Electricity / Power",
+      "keywords": ["power", "electricity", "current", "karent", "light", "voltage", "BESCOM", "transformer", "meter", "bill"],
+      "common_issues": ["Power cut", "Voltage fluctuation", "Faulty meter", "High bill", "Transformer failure", "No new connection"]
+    },
+    {
+      "id": "water",
+      "name": "Water Supply",
+      "keywords": ["water", "neeru", "niru", "supply", "bore", "borewell", "tank", "pipe", "contamination"],
+      "common_issues": ["No water supply", "Contaminated water", "Broken pipe", "Irregular supply", "Borewell failure"]
+    },
+    {
+      "id": "ration",
+      "name": "Ration / PDS",
+      "keywords": ["ration", "reshun", "card", "rice", "wheat", "BPL", "APL", "fair price", "anna bhagya"],
+      "common_issues": ["Ration card not received", "Wrong category", "Short supply", "Shop not open", "Name missing"]
+    },
+    {
+      "id": "health",
+      "name": "Health Services",
+      "keywords": ["hospital", "aaspathre", "dawakhane", "doctor", "medicine", "ambulance", "PHC", "health"],
+      "common_issues": ["No doctor available", "Hospital far away", "Medicine not available", "Ambulance not responding"]
+    },
+    {
+      "id": "roads",
+      "name": "Roads / Infrastructure",
+      "keywords": ["road", "raste", "pothole", "gundi", "bridge", "footpath", "drainage", "gutter"],
+      "common_issues": ["Potholes", "Road damaged", "No street lights", "Blocked drainage", "Bridge unsafe"]
+    },
+    {
+      "id": "municipal",
+      "name": "Municipal / Civic",
+      "keywords": ["garbage", "kasa", "waste", "cleaning", "sweeping", "palika", "corporation", "tax", "license"],
+      "common_issues": ["Garbage not collected", "Open dumping", "Stray animals", "Illegal construction", "Tax dispute"]
+    }
+  ]
+}
